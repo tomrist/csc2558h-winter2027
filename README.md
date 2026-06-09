@@ -1,4 +1,4 @@
-### Syllabus for CSC 2558H - Tech Abuse in Interpersonal Contexts
+# Syllabus for CSC 2558H - Tech Abuse in Interpersonal Contexts
 
 
 Welcome to CSC 2558H, Tech Abuse in Interpersonal Contexts. Safe access to
@@ -35,18 +35,18 @@ Note this is still preliminary and will be updated as we get closer to the start
 
 
 
-# Recommended background: 
+## Recommended background: 
 
 This class is designed for students with a range of expertise and backgrounds, including social work, computer science, and more. As such, it will not assume students have a background in computer science or social work, rather material should be accessible to anyone familiar with daily use of digital technologies. 
 
-# Deliverables and Grading
+## Deliverables and Grading
 
 * 20% homework assignments
 * 40% resource guide project
 * 40% final project
 
 
-# Readings
+## Readings
 
 Readings will be a combination of best practice guides, news articles, and
 academic papers. There will typically be one item required to be read before
@@ -55,11 +55,11 @@ reading should require around 2 hours or less.  See the tentative schedule linke
 for readings.
   
 
-# Homework assignments:
+## Homework assignments:
 The class will have several homework assignments. These will task students with various exercises, such as evaluation of abuse scenarios, critique of tech abuse survivor support professional interactions, and exploration of the potential for use of digital technologies in abuse settings. Homeworks will require short writeups (less than one page) and will be used to seed in-class discussions; students will be expected to be able to provide clear oral descriptions of their results when called on in class. 
 
 
-# Resource guide project:
+## Resource guide project:
 
 This will involve developing new or updating existing resource guides for
 survivors or advocates working with them. The project can be done with a
@@ -76,7 +76,7 @@ client-centered and trauma-informed, and quality of feedback to the other group.
 
 High quality guides will be made available publicly with permission of the student group; grading will not be affected by this choice. 
 
-# Final project:
+## Final project:
 The final project will task student groups with choosing a topic that relates to tech abuse and exploring it in more depth. Examples could include a literature and resource survey on tech abuse as it intersects with particular interpersonal violence contexts or survivor populations, investigation into specific technical tools used in abuse, or development of new training materials useful for tech abuse clinics. The deliverable will be a short presentation to be delivered in the last week of class. Each group should meet with the instructor at least two times to get feedback on their topic selection and progress. 
 
 
