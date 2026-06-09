@@ -18,11 +18,11 @@ students have a background in computer science or social work, rather material
 should be accessible to anyone familiar with daily use of digital technologies. 
 
 
-Classroom: HS 100 (https://lsm.utoronto.ca/ws/f?p=210:1::::::)
+Classroom: [HS 100](https://lsm.utoronto.ca/ws/f?p=210:1::::::)
 
 Lecture time: 1:00pm-3:00pm Mondays
 
-Instructor: Tom Ristenpart (https://www.cs.toronto.edu/~ristenpart/)
+Instructor: [Tom Ristenpart](https://www.cs.toronto.edu/~ristenpart/)
 
 Office hours: TBA
 
