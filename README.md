@@ -32,9 +32,16 @@ Note this is still preliminary and will be updated as we get closer to the start
 
 
 
-## Recommended background: 
+## Recommended background
 
 This class is designed for students with a range of expertise and backgrounds, including social work, computer science, and more. As such, it will not assume students have a background in computer science or social work, rather material should be accessible to anyone familiar with daily use of digital technologies. 
+
+If you have any questions or concerns about your background please don't
+hesitate to reach out to the instructor.
+
+## Registering for the class
+
+Registration dates for different University of Toronto units are available [here](https://web.cs.toronto.edu/graduate/timetable). Note that we are reserving spaces in the class for School of Social Work students, who can register in August. 
 
 ## Deliverables and Grading
 
