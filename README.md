@@ -1,6 +1,5 @@
-### Syllabus for CS 5830
+### Syllabus for CSC 2558H - Tech Abuse in Interpersonal Contexts
 
-# Syllabus for CS 5830
 
 Welcome to CSC 2558H, Tech Abuse in Interpersonal Contexts. Safe access to
 digital technologies increasingly plays an important role in personal well-being.
@@ -19,7 +18,7 @@ students have a background in computer science or social work, rather material
 should be accessible to anyone familiar with daily use of digital technologies. 
 
 
-Classroom: Bloomberg Center 131
+Classroom: HS 100 (https://lsm.utoronto.ca/ws/f?p=210:1::::::)
 
 Lecture time: 1:00pm-3:00pm Mondays
 
@@ -31,24 +30,49 @@ TAs: TBA
 
 TA Office hours: TBA
 
+Lecture schedule and readings can be found [here](https://docs.google.com/spreadsheets/d/1BZMoGJ0Ali1Ml_bYeMrmpV8sWtjyAjNen8pdhdfnXgM/edit?usp=sharing). 
+Note this is still preliminary and will be updated as we get closer to the start of the class. 
 
-### Recommended background: 
+
+
+# Recommended background: 
 
 This class is designed for students with a range of expertise and backgrounds, including social work, computer science, and more. As such, it will not assume students have a background in computer science or social work, rather material should be accessible to anyone familiar with daily use of digital technologies. 
 
-### Deliverables and Grading
+# Deliverables and Grading
 
 * 20% homework assignments
 * 40% resource guide project
 * 40% final project
 
 
+# Readings
+
+Readings will be a combination of best practice guides, news articles, and
+academic papers. There will typically be one item required to be read before
+class, with students expected to be prepared to discuss the reading. Each
+reading should require around 2 hours or less.  See the tentative schedule linked above 
+for readings.
+  
+
 # Homework assignments:
 The class will have several homework assignments. These will task students with various exercises, such as evaluation of abuse scenarios, critique of tech abuse survivor support professional interactions, and exploration of the potential for use of digital technologies in abuse settings. Homeworks will require short writeups (less than one page) and will be used to seed in-class discussions; students will be expected to be able to provide clear oral descriptions of their results when called on in class. 
 
 
 # Resource guide project:
-This will involve developing new or updating existing resource guides for survivors or advocates working with them. The project can be done with a partner. You can see examples of existing guides at https://ceta.tech.cornell.edu/resources and https://techsafe.bcsth.ca/resources/. The deliverable will include the guide in PDF, web, or other suitable format, as well as constructive feedback on another group’s guide. The latter will be done individually. Students will be given an opportunity to improve their guides in response to feedback, with deliverables being the first and second versions of their guides along with the feedback they provided to other groups. The project will be graded based on topical relevance, editorial quality, utility to survivors including the extent to which it is client-centered and trauma-informed, and quality of feedback to the other group. 
+
+This will involve developing new or updating existing resource guides for
+survivors or advocates working with them. The project can be done with a
+partner. You can see examples of existing guides on the
+[CETA resources page](https://ceta.tech.cornell.edu/resources) and
+the [Tech Safe BC page](https://techsafe.bcsth.ca/resources/). The deliverable will include the guide in
+PDF, web, or other suitable format, as well as constructive feedback on another
+group’s guide. The latter will be done individually. Students will be given an
+opportunity to improve their guides in response to feedback, with deliverables
+being the first and second versions of their guides along with the feedback they
+provided to other groups. The project will be graded based on topical relevance,
+editorial quality, utility to survivors including the extent to which it is
+client-centered and trauma-informed, and quality of feedback to the other group. 
 
 High quality guides will be made available publicly with permission of the student group; grading will not be affected by this choice. 
 
