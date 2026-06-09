@@ -1,4 +1,3 @@
-# Syllabus for CSC 2558H - Tech Abuse in Interpersonal Contexts
 
 
 Welcome to CSC 2558H  Tech Abuse in Interpersonal Contexts at the University of Toronto. 
