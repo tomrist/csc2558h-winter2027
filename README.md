@@ -1,7 +1,9 @@
 # Syllabus for CSC 2558H - Tech Abuse in Interpersonal Contexts
 
 
-Welcome to CSC 2558H, Tech Abuse in Interpersonal Contexts. Safe access to
+Welcome to CSC 2558H  Tech Abuse in Interpersonal Contexts at the University of Toronto. 
+
+Safe access to
 digital technologies increasingly plays an important role in personal well-being.
 As such, it has become an increasingly powerful lever for coercive control
 tactics in abuse settings such as intimate partner violence, domestic violence,
@@ -12,10 +14,6 @@ of dual-use technologies; products built for abuse and the ecosystem of vendors
 behind them; abuse-resistent technology design; and the design and delivery of
 survivor-support interventions in the form of tech abuse clinics. 
 
-This class is designed for students with a range of expertise and backgrounds,
-including social work, computer science, and more. As such, it will not assume
-students have a background in computer science or social work, rather material
-should be accessible to anyone familiar with daily use of digital technologies. 
 
 
 Classroom: [HS 100](https://lsm.utoronto.ca/ws/f?p=210:1::::::)
