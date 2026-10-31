@@ -10,7 +10,7 @@ human trafficking, and more. This course will explore technology abuse in
 interpersonal contexts, introducing students to the types of tech abuse seen in
 practice; understanding tech abuse within abuse contexts more broadly; the role
 of dual-use technologies; products built for abuse and the ecosystem of vendors
-behind them; abuse-resistent technology design; and the design and delivery of
+behind them; abuse-resistant technology design; and the design and delivery of
 survivor-support interventions in the form of tech abuse clinics. 
 
 
